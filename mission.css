@@ -1,0 +1,888 @@
+/* --- Variables --- */
+:root {
+    --deep-maroon: #4a0404;
+    --bright-maroon: #5e0b0b;
+    --gold: #d44e37;
+    --white: #ffffff;
+    --black: #000000;
+    --text-cream: #f1e5ac;
+}
+
+@media(max-width:768px) {
+
+    .site-menu-btn {
+        display: block;
+        z-index: 9999;
+    }
+
+    .site-nav-panel {
+
+        display: none;
+
+        position: absolute;
+
+        top: 92px;
+
+        left: 0;
+
+        width: 100%;
+
+        background: #5b0013;
+
+        padding: 20px;
+
+    }
+
+    .site-nav-panel.active {
+
+        display: block;
+
+    }
+
+    .site-nav-links {
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+    .site-actions {
+
+        flex-direction: column;
+
+        margin-top: 20px;
+    }
+
+}
+
+/* --- Global Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    overflow-x: hidden;
+}
+
+/* --- Navbar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: linear-gradient(to right, var(--deep-maroon), var(--bright-maroon), var(--deep-maroon));
+    border-bottom: 2px solid var(--gold);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+    color: var(--white);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--gold);
+}
+
+.btn-donate {
+    padding: 10px 22px;
+    background: var(--gold);
+    color: var(--black);
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-donate:hover {
+    background: #b8402d;
+    transform: scale(1.05);
+}
+
+/* --- Mission Section & Background --- */
+.mission-container {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background: url('advikmata.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 150px 5% 80px;
+}
+
+.dark-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(42, 0, 0, 0.75);
+    /* Maroon shade overlay for religious feel */
+    z-index: 1;
+}
+
+.main-wrapper {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+}
+
+/* --- Heading --- */
+.heading-area {
+    margin-bottom: 60px;
+}
+
+.sankalp-text {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.page-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    color: var(--white);
+}
+
+.page-title span {
+    color: var(--gold);
+}
+
+.line {
+    width: 80px;
+    height: 3px;
+    background: var(--gold);
+    margin: 15px auto;
+}
+
+/* --- Mission Grid --- */
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* ==========================================================================
+   Our Foundations Section Styles (Fixing Text Visibility)
+   ========================================================================== */
+
+/* अगर आपके HTML में "Our Foundations" के लिए यह क्लास है */
+.foundations-section h2,
+.section-title {
+    font-size: 2.8rem;
+    color: #3d1414;
+    /* "Our" का रंग गहरा मैरून */
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* "Foundations" (जो span टैग के अंदर होगा) उसे गहरा और साफ़ गोल्डन लुक देने के लिए */
+.foundations-section h2 span,
+.section-title span {
+    color: #bfa143;
+    /* साफ़ दिखने वाला गहरा गोल्डन */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    /* हल्का सा शैडो ताकि ये उभर कर दिखे */
+}
+
+/* नीचे वाला छोटा टेक्स्ट (The Divine Inspiration...) जो गायब हो रहा था */
+.foundations-section p,
+.section-subtitle-dark {
+    font-size: 1.1rem;
+    color: #444444;
+    /* डार्क ग्रे रंग ताकि हल्के बैकग्राउंड पर 100% साफ़ दिखे */
+    font-weight: 500;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    letter-spacing: 0.5px;
+}
+
+.body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.mission-grid {
+    display: flex;
+    /* Sabko ek line mein laane ke liye */
+    justify-content: center;
+    gap: 20px;
+    /* Cards ke beech ki doori */
+    flex-wrap: nowrap;
+    /* Force karega ek hi line mein rehne ko */
+    padding: 40px 0;
+}
+
+.mission-card {
+    flex: 1;
+    /* Sab cards barabar width ke honge */
+    background: rgba(255, 255, 255, 0.05);
+    /* Transparent look */
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Shine effect on Hover */
+.mission-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #d44437;
+    /* Gold border on hover */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.mission-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -100%;
+    width: 50%;
+    height: 200%;
+    background: linear-gradient(to right, transparent, rgba(212, 175, 55, 0.2), transparent);
+    transform: rotate(30deg);
+    transition: 0.8s;
+}
+
+.mission-card:hover::before {
+    left: 150%;
+    /* Hover karne par shine move karegi */
+}
+
+.img-box {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 20px;
+    border-radius: 15px;
+    border: 2px solid #d4af37;
+    overflow: hidden;
+    background: #fff;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mission-card h3 {
+    color: #d4af37;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: #f1f1f1;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Mobile check: Mobile par cards ek ke niche ek ho jayenge automatic */
+@media (max-width: 992px) {
+    .mission-grid {
+        flex-wrap: wrap;
+    }
+
+    .mission-card {
+        flex: 0 0 45%;
+        /* Tab par 2-2 cards */
+    }
+}
+
+@media (max-width: 600px) {
+    .mission-card {
+        flex: 0 0 100%;
+        /* Mobile par 1-1 card */
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+}
+
+.glass-box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 45px 25px;
+    transition: 0.4s ease;
+}
+
+.glass-box:hover {
+    transform: translateY(-12px);
+    border-color: var(--gold);
+    background: rgba(74, 4, 4, 0.5);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.icon-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    border: 2px solid var(--gold);
+    padding: 5px;
+    background: white;
+}
+
+.glass-box h3 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+.glass-box p {
+    color: var(--text-cream);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background: #330202;
+    padding: 70px 5% 30px;
+    border-top: 2px solid var(--gold);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.footer-col h3 {
+    color: var(--gold);
+    margin-bottom: 25px;
+    font-size: 1.3rem;
+}
+
+.footer-logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.footer-logo span {
+    color: var(--gold);
+}
+
+.footer-desc {
+    color: #bbb;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+    padding-left: 5px;
+}
+
+.contact-info {
+    list-style: none;
+    color: #bbb;
+}
+
+.contact-info li {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact-info i {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #777;
+    font-size: 0.85rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .page-title {
+        font-size: 2.6rem;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    /* यहाँ आप बाद में मोबाइल हैमबर्गर मेनू जोड़ सकते हैं */
+    .mission-container {
+        padding-top: 120px;
+    }
+}
+
+.counter-section {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 40px 20px;
+    background-color: #3d1414;
+    /* आपका थीम कलर */
+    text-align: center;
+}
+
+.counter-box {
+    flex: 1;
+}
+
+/* नंबरों को बड़ा और चमकीला गोल्डन बनाने के लिए */
+.counter-number {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #bfa143;
+    /* सुनहरी/गोल्डन रंग */
+    margin-bottom: 5px;
+    font-family: sans-serif;
+}
+
+.counter-box p {
+    color: #ffffff;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================================================
+   FINAL RESPONSIVE NAVBAR + MOBILE FIX
+   Paste-safe: overrides older duplicate navbar rules
+   ========================================================= */
+
+.site-navbar,
+.site-navbar * {
+    box-sizing: border-box;
+}
+
+.site-navbar {
+    width: 100% !important;
+    position: sticky !important;
+    top: 0 !important;
+    left: 0 !important;
+    z-index: 99999 !important;
+    background: #5b0013 !important;
+    border-bottom: 3px solid #d4af37 !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .22) !important;
+}
+
+.site-nav-inner {
+    width: 90% !important;
+    max-width: 1400px !important;
+    min-height: 92px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 24px !important;
+}
+
+.site-logo {
+    color: #fff !important;
+    text-decoration: none !important;
+    font-family: 'Cinzel', 'Playfair Display', serif !important;
+    font-size: 32px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1px !important;
+    white-space: nowrap !important;
+}
+
+.site-logo span {
+    color: #d4af37 !important;
+}
+
+.site-nav-panel {
+    display: flex !important;
+    align-items: center !important;
+    gap: 30px !important;
+}
+
+.site-nav-links {
+    display: flex !important;
+    align-items: center !important;
+    gap: 30px !important;
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.site-nav-links li {
+    list-style: none !important;
+    margin: 0 !important;
+}
+
+.site-nav-links a {
+    color: #fff !important;
+    text-decoration: none !important;
+    text-transform: uppercase !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    letter-spacing: .5px !important;
+}
+
+.site-nav-links a:hover,
+.site-nav-links a.active {
+    color: #d4af37 !important;
+}
+
+.site-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 18px !important;
+}
+
+.site-donate {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 48px !important;
+    padding: 0 28px !important;
+    border-radius: 999px !important;
+    background: #d4af37 !important;
+    color: #2b0000 !important;
+    text-decoration: none !important;
+    font-weight: 900 !important;
+    text-transform: uppercase !important;
+    letter-spacing: .5px !important;
+    border: 0 !important;
+}
+
+.site-menu-btn {
+    display: none !important;
+    width: 46px !important;
+    height: 42px !important;
+    border: 2px solid #d4af37 !important;
+    border-radius: 10px !important;
+    background: transparent !important;
+    cursor: pointer !important;
+    padding: 8px !important;
+}
+
+.site-menu-btn span {
+    display: block !important;
+    width: 100% !important;
+    height: 3px !important;
+    background: #fff !important;
+    border-radius: 10px !important;
+    margin: 5px 0 !important;
+    transition: .3s ease !important;
+}
+
+.site-menu-btn.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg) !important;
+}
+
+.site-menu-btn.active span:nth-child(2) {
+    opacity: 0 !important;
+}
+
+.site-menu-btn.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg) !important;
+}
+
+/* Google translator clean */
+#google_translate_element {
+    min-width: 140px !important;
+}
+
+.goog-te-gadget {
+    font-size: 0 !important;
+}
+
+.goog-te-gadget .goog-te-combo {
+    max-width: 160px !important;
+    width: 160px !important;
+    padding: 8px 10px !important;
+    border-radius: 8px !important;
+    border: 1px solid #d4af37 !important;
+    background: #fff !important;
+    color: #3b0000 !important;
+    font-size: 13px !important;
+}
+
+/* Hide old navbars if they remained anywhere */
+.navbar:not(.site-navbar),
+.main-nav,
+.nav-menu,
+header:not(.site-navbar):has(.nav-container) {
+    display: none !important;
+}
+
+/* If old index hero had fixed-header margin, remove it with sticky navbar */
+.hero-section {
+    margin-top: 0 !important;
+}
+
+/* Homepage mantra bar directly under navbar */
+.mantra-bar {
+    top: 0 !important;
+}
+
+/* General responsive content safety */
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+/* Mobile */
+@media(max-width:768px) {
+
+    .site-nav-inner {
+        width: 100% !important;
+        min-height: 92px !important;
+        padding: 0 18px !important;
+    }
+
+    .site-logo {
+        font-size: 24px !important;
+        line-height: 1.1 !important;
+    }
+
+    .site-menu-btn {
+        display: block !important;
+        flex-shrink: 0 !important;
+    }
+
+    .site-nav-panel {
+        display: none !important;
+        position: absolute !important;
+        top: 92px !important;
+        left: 0 !important;
+        width: 100% !important;
+        background: #5b0013 !important;
+        border-top: 2px solid #d4af37 !important;
+        padding: 22px 18px 26px !important;
+        text-align: center !important;
+        box-shadow: 0 14px 28px rgba(0, 0, 0, .28) !important;
+    }
+
+    .site-nav-panel.active {
+        display: block !important;
+    }
+
+    .site-nav-links {
+        flex-direction: column !important;
+        gap: 0 !important;
+        width: 100% !important;
+    }
+
+    .site-nav-links a {
+        display: block !important;
+        width: 100% !important;
+        padding: 13px 10px !important;
+        font-size: 17px !important;
+        border-bottom: 1px solid rgba(255, 255, 255, .14) !important;
+    }
+
+    .site-actions {
+        margin-top: 18px !important;
+        flex-direction: column !important;
+        gap: 14px !important;
+        justify-content: center !important;
+    }
+
+    #google_translate_element,
+    .goog-te-gadget .goog-te-combo {
+        width: 100% !important;
+        max-width: 230px !important;
+        margin: 0 auto !important;
+    }
+
+    .site-donate {
+        min-height: 46px !important;
+        padding: 0 34px !important;
+    }
+
+    .container,
+    .nav-container {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .container-premium {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 28px !important;
+        padding: 0 18px !important;
+        text-align: center !important;
+    }
+
+    .premium-col-left,
+    .premium-col-center,
+    .premium-col-right {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .traditional-border-box {
+        padding: 26px 20px !important;
+    }
+
+    .leader-title,
+    .about-banner h1,
+    .page-title,
+    .consultant-hero h1,
+    .healing-header h1 {
+        font-size: 38px !important;
+        line-height: 1.15 !important;
+    }
+
+    .about-banner {
+        padding-top: 45px !important;
+        padding-bottom: 45px !important;
+    }
+
+    .about-banner p {
+        font-size: 17px !important;
+        line-height: 1.5 !important;
+        margin-top: 12px !important;
+        color: #f4caca !important;
+    }
+
+    .golden-photo-frame img,
+    .mentor-img {
+        height: auto !important;
+        max-height: 420px !important;
+        object-fit: cover !important;
+    }
+
+    .premium-col-right,
+    .mata-mini-profile,
+    .pillars-list {
+        text-align: left !important;
+    }
+
+    .pillar-item {
+        align-items: flex-start !important;
+    }
+
+    .banner-container,
+    .booking-card,
+    .footer-container,
+    .mentor-card-premium .row,
+    .info-meta-container {
+        flex-direction: column !important;
+        display: flex !important;
+    }
+
+    .mission-grid,
+    .process-grid,
+    .shorts-grid-system {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 24px !important;
+    }
+
+    .mission-container,
+    .healing-header,
+    .consultant-hero {
+        padding-left: 18px !important;
+        padding-right: 18px !important;
+    }
+
+    .main-title {
+        font-size: 40px !important;
+    }
+
+    .hero-content {
+        padding: 0 18px !important;
+    }
+
+    .mantra-bar h2 {
+        font-size: 14px !important;
+        line-height: 1.5 !important;
+    }
+}
+
+@media(max-width:420px) {
+    .site-logo {
+        font-size: 21px !important;
+    }
+
+    .leader-title,
+    .about-banner h1,
+    .page-title,
+    .consultant-hero h1,
+    .healing-header h1 {
+        font-size: 32px !important;
+    }
+}

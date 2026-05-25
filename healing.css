@@ -1,0 +1,1070 @@
+/* --- 1. Global Setup --- */
+:root {
+    --maroon: #4a0e0e;
+    --gold: #d44937;
+    --light-gold: #f1e5ac;
+    --white: #ffffff;
+    --gray: #f8f9fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+@media(max-width:768px) {
+
+    .site-menu-btn {
+        display: block;
+        z-index: 9999;
+    }
+
+    .site-nav-panel {
+
+        display: none;
+
+        position: absolute;
+
+        top: 92px;
+
+        left: 0;
+
+        width: 100%;
+
+        background: #5b0013;
+
+        padding: 20px;
+
+    }
+
+    .site-nav-panel.active {
+
+        display: block;
+
+    }
+
+    .site-nav-links {
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+    .site-actions {
+
+        flex-direction: column;
+
+        margin-top: 20px;
+    }
+
+}
+
+body {
+    background-color: var(--gray);
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- 2. Navbar Styling --- */
+.navbar {
+    background: var(--maroon);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    border-bottom: 3px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 24px;
+    font-weight: 700;
+    font-family: 'Playfair Display', serif;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* --- 3. Header Section --- */
+.healing-header {
+    background: linear-gradient(rgba(74, 14, 14, 0.8), rgba(74, 14, 14, 0.8)),
+        url('https://images.unsplash.com/photo-1528715471579-d1bcf0ba5e83?auto=format&fit=crop&q=80');
+    /* Spiritual Background */
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    text-align: center;
+    padding: 100px 0;
+}
+
+.healing-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+.healing-header h1 span {
+    color: var(--gold);
+}
+
+/* --- 4. Content & Intro --- */
+.content-section {
+    padding: 60px 0;
+}
+
+.intro-box {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.gold-line {
+    width: 80px;
+    height: 3px;
+    background: var(--gold);
+    margin: 15px auto;
+}
+
+/* --- 5. Booking Card (The Main Highlight) --- */
+.booking-card {
+    display: flex;
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.booking-info {
+    flex: 1;
+    padding: 40px;
+    position: relative;
+    background: var(--white);
+}
+
+.om-bg {
+    position: absolute;
+    top: -10px;
+    right: 10px;
+    font-size: 100px;
+    color: rgba(212, 175, 55, 0.05);
+    font-weight: bold;
+}
+
+.benefit-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.benefit-list li {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.benefit-list li i {
+    color: var(--gold);
+    margin-right: 15px;
+    width: 20px;
+}
+
+.booking-action {
+    flex: 0.8;
+    background: var(--maroon);
+    color: var(--white);
+    padding: 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.service-tag {
+    background: var(--gold);
+    color: var(--maroon);
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.free-heading {
+    margin: 20px 0;
+    color: var(--gold);
+}
+
+.wa-action-btn {
+    background: #25d366;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-block;
+    margin: 20px 0;
+    transition: 0.3s;
+}
+
+.wa-action-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+}
+
+/* --- 6. Process Steps --- */
+.process-section {
+    padding: 80px 0;
+    background: #fff8f0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.step-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    border-bottom: 4px solid var(--gold);
+}
+
+.step-card:hover {
+    transform: translateY(-10px);
+}
+
+.step-no {
+    font-size: 40px;
+    font-weight: 800;
+    color: rgba(74, 14, 14, 0.1);
+    display: block;
+}
+
+/* --- 7. Footer --- */
+.main-footer {
+    background: var(--maroon);
+    color: var(--white);
+    padding: 60px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-logo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: var(--gold);
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-socials a {
+    color: var(--white);
+    font-size: 20px;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.footer-socials a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* --- 8. Floating Button --- */
+.floating-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #25d366;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.content-section {
+    background: linear-gradient(rgba(44, 7, 7, 0.95), rgba(44, 7, 7, 0.95)),
+        url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    /* Dark Texture */
+    padding: 80px 0;
+    color: #fdfaf0;
+    /* Light cream text for readability */
+}
+
+.intro-box h2 {
+    color: #d4af37;
+    /* Golden Title */
+    font-size: 2.5rem;
+    font-family: 'Playfair Display', serif;
+    /* Blink Animation yahan add ho rahi hai */
+    animation: divineBlink 3s ease-in-out infinite;
+}
+
+@keyframes divineBlink {
+    0% {
+        opacity: 1;
+        text-shadow: 0 0 5px rgba(212, 175, 55, 0.3);
+    }
+
+    50% {
+        opacity: 0.8;
+        text-shadow: 0 0 20px rgba(212, 175, 55, 0.8), 0 0 30px rgba(212, 175, 55, 0.4);
+        transform: scale(1.01);
+        /* Halka sa bada hoga */
+    }
+
+    100% {
+        opacity: 1;
+        text-shadow: 0 0 5px rgba(212, 175, 55, 0.3);
+    }
+}
+
+/* Paragraph text ko thoda saaf dikhane ke liye */
+.intro-box p {
+    font-size: 1.1rem;
+    color: #e0d5c1;
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.gold-line {
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    margin: 20px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.gold-line::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, #fff, transparent);
+    animation: lightSweep 2s infinite;
+}
+
+@keyframes lightSweep {
+    100% {
+        left: 100%;
+    }
+}
+
+/* Card ke baayein (left) hisse ka text color fix */
+.booking-info {
+    background: #ffffff;
+    color: #4a0e0e !important;
+    /* Dark Maroon for visibility */
+    padding: 40px;
+}
+
+.booking-info h3 {
+    color: #4a0e0e !important;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.booking-info p {
+    color: #555 !important;
+    /* Halka grey/black description ke liye */
+}
+
+.benefit-list li {
+    color: #4a0e0e !important;
+    font-weight: 500;
+}
+
+.intro-box {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.intro-box h2 {
+    color: #d4af37 !important;
+    /* Sharp Golden */
+    font-family: 'Playfair Display', serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    /* Subtle Breathing Glow */
+    animation: divineGlow 3s ease-in-out infinite;
+}
+
+.intro-box p {
+    color: #f1e5ac !important;
+    /* Halka Golden-White text */
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+/* Nayi Animated Gold Line */
+.gold-line {
+    width: 150px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    margin: 10px auto;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+/* Heading ke liye Glowing Blink */
+@keyframes divineGlow {
+
+    0%,
+    100% {
+        opacity: 1;
+        text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+    }
+
+    50% {
+        opacity: 0.7;
+        /* Halka sa fade hoga */
+        text-shadow: 0 0 25px rgba(212, 175, 55, 1), 0 0 40px rgba(212, 175, 55, 0.6);
+        transform: scale(1.02);
+        /* Thoda sa bada hoga */
+    }
+}
+
+/* Paragraph ke liye Soft Blink */
+@keyframes softFade {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
+}
+
+.gold-line {
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    margin: 15px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.gold-line::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+    animation: shineMove 2.5s infinite;
+}
+
+@keyframes shineMove {
+    to {
+        left: 100%;
+    }
+}
+
+/* Intro Section Styling */
+.intro-box h2 {
+    color: #d4af37 !important;
+    /* Golden Color */
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    text-align: center;
+    margin-bottom: 10px;
+
+    /* Blinking Animation Trigger */
+    animation: divineGlow 3s ease-in-out infinite;
+}
+
+.intro-box p {
+    color: #f1e5ac !important;
+    /* Light Creamy Gold */
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    max-width: 850px;
+    margin: 0 auto;
+    /* Paragraph ko thoda dhire blink karwane ke liye */
+    animation: softFade 4s ease-in-out infinite;
+}
+
+/* --- Process Section Background --- */
+.process-section {
+    background: #fdfaf0;
+    /* Creamy background */
+    background-image: radial-gradient(#d4af3722 1px, transparent 1px);
+    background-size: 30px 30px;
+    padding: 100px 0;
+}
+
+/* --- Creative Title Style --- */
+.creative-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: #4a0e0e;
+}
+
+.creative-title span {
+    color: #d4af37;
+    font-style: italic;
+}
+
+.divine-divider {
+    color: #d4af37;
+    font-size: 24px;
+    margin: 10px 0 50px;
+}
+
+/* --- Creative Cards --- */
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.step-card-creative {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    box-shadow: 0 10px 30px rgba(74, 14, 14, 0.05);
+    transition: all 0.4s ease;
+    overflow: hidden;
+}
+
+/* Golden Icon Wrap */
+.icon-wrap {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #fdfaf0, #fff);
+    border: 2px solid #d4af37;
+    border-radius: 50%;
+    margin: 0 auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.icon-wrap i {
+    font-size: 30px;
+    color: #d4af37;
+    transition: 0.4s;
+}
+
+.step-number {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background: #4a0e0e;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+}
+
+/* Hover Effects */
+.step-card-creative:hover {
+    transform: translateY(-15px);
+    background: #4a0e0e;
+    box-shadow: 0 20px 40px rgba(74, 14, 14, 0.3);
+}
+
+.step-card-creative:hover h4,
+.step-card-creative:hover p {
+    color: white;
+}
+
+.step-card-creative:hover .icon-wrap {
+    background: #d4af37;
+    border-color: white;
+}
+
+.step-card-creative:hover .icon-wrap i {
+    color: #4a0e0e;
+}
+
+.step-card-creative:hover .step-number {
+    background: #d4af37;
+    color: #4a0e0e;
+}
+
+/* --- 9. Tablet & Mobile Responsive --- */
+@media (max-width: 991px) {
+    .booking-card {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    /* Add a JS hamburger menu for full functionality */
+    .healing-header h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .floating-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+
+/* =========================================================
+   FINAL RESPONSIVE NAVBAR + MOBILE FIX
+   Paste-safe: overrides older duplicate navbar rules
+   ========================================================= */
+
+.site-navbar,
+.site-navbar * {
+    box-sizing: border-box;
+}
+
+.site-navbar {
+    width: 100% !important;
+    position: sticky !important;
+    top: 0 !important;
+    left: 0 !important;
+    z-index: 99999 !important;
+    background: #5b0013 !important;
+    border-bottom: 3px solid #d4af37 !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .22) !important;
+}
+
+.site-nav-inner {
+    width: 90% !important;
+    max-width: 1400px !important;
+    min-height: 92px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 24px !important;
+}
+
+.site-logo {
+    color: #fff !important;
+    text-decoration: none !important;
+    font-family: 'Cinzel', 'Playfair Display', serif !important;
+    font-size: 32px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1px !important;
+    white-space: nowrap !important;
+}
+
+.site-logo span {
+    color: #d4af37 !important;
+}
+
+.site-nav-panel {
+    display: flex !important;
+    align-items: center !important;
+    gap: 30px !important;
+}
+
+.site-nav-links {
+    display: flex !important;
+    align-items: center !important;
+    gap: 30px !important;
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.site-nav-links li {
+    list-style: none !important;
+    margin: 0 !important;
+}
+
+.site-nav-links a {
+    color: #fff !important;
+    text-decoration: none !important;
+    text-transform: uppercase !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    letter-spacing: .5px !important;
+}
+
+.site-nav-links a:hover,
+.site-nav-links a.active {
+    color: #d4af37 !important;
+}
+
+.site-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 18px !important;
+}
+
+.site-donate {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 48px !important;
+    padding: 0 28px !important;
+    border-radius: 999px !important;
+    background: #d4af37 !important;
+    color: #2b0000 !important;
+    text-decoration: none !important;
+    font-weight: 900 !important;
+    text-transform: uppercase !important;
+    letter-spacing: .5px !important;
+    border: 0 !important;
+}
+
+.site-menu-btn {
+    display: none !important;
+    width: 46px !important;
+    height: 42px !important;
+    border: 2px solid #d4af37 !important;
+    border-radius: 10px !important;
+    background: transparent !important;
+    cursor: pointer !important;
+    padding: 8px !important;
+}
+
+.site-menu-btn span {
+    display: block !important;
+    width: 100% !important;
+    height: 3px !important;
+    background: #fff !important;
+    border-radius: 10px !important;
+    margin: 5px 0 !important;
+    transition: .3s ease !important;
+}
+
+.site-menu-btn.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg) !important;
+}
+
+.site-menu-btn.active span:nth-child(2) {
+    opacity: 0 !important;
+}
+
+.site-menu-btn.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg) !important;
+}
+
+/* Google translator clean */
+#google_translate_element {
+    min-width: 140px !important;
+}
+
+.goog-te-gadget {
+    font-size: 0 !important;
+}
+
+.goog-te-gadget .goog-te-combo {
+    max-width: 160px !important;
+    width: 160px !important;
+    padding: 8px 10px !important;
+    border-radius: 8px !important;
+    border: 1px solid #d4af37 !important;
+    background: #fff !important;
+    color: #3b0000 !important;
+    font-size: 13px !important;
+}
+
+/* Hide old navbars if they remained anywhere */
+.navbar:not(.site-navbar),
+.main-nav,
+.nav-menu,
+header:not(.site-navbar):has(.nav-container) {
+    display: none !important;
+}
+
+/* If old index hero had fixed-header margin, remove it with sticky navbar */
+.hero-section {
+    margin-top: 0 !important;
+}
+
+/* Homepage mantra bar directly under navbar */
+.mantra-bar {
+    top: 0 !important;
+}
+
+/* General responsive content safety */
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+/* Mobile */
+@media(max-width:768px) {
+
+    .site-nav-inner {
+        width: 100% !important;
+        min-height: 92px !important;
+        padding: 0 18px !important;
+    }
+
+    .site-logo {
+        font-size: 24px !important;
+        line-height: 1.1 !important;
+    }
+
+    .site-menu-btn {
+        display: block !important;
+        flex-shrink: 0 !important;
+    }
+
+    .site-nav-panel {
+        display: none !important;
+        position: absolute !important;
+        top: 92px !important;
+        left: 0 !important;
+        width: 100% !important;
+        background: #5b0013 !important;
+        border-top: 2px solid #d4af37 !important;
+        padding: 22px 18px 26px !important;
+        text-align: center !important;
+        box-shadow: 0 14px 28px rgba(0, 0, 0, .28) !important;
+    }
+
+    .site-nav-panel.active {
+        display: block !important;
+    }
+
+    .site-nav-links {
+        flex-direction: column !important;
+        gap: 0 !important;
+        width: 100% !important;
+    }
+
+    .site-nav-links a {
+        display: block !important;
+        width: 100% !important;
+        padding: 13px 10px !important;
+        font-size: 17px !important;
+        border-bottom: 1px solid rgba(255, 255, 255, .14) !important;
+    }
+
+    .site-actions {
+        margin-top: 18px !important;
+        flex-direction: column !important;
+        gap: 14px !important;
+        justify-content: center !important;
+    }
+
+    #google_translate_element,
+    .goog-te-gadget .goog-te-combo {
+        width: 100% !important;
+        max-width: 230px !important;
+        margin: 0 auto !important;
+    }
+
+    .site-donate {
+        min-height: 46px !important;
+        padding: 0 34px !important;
+    }
+
+    .container,
+    .nav-container {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .container-premium {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 28px !important;
+        padding: 0 18px !important;
+        text-align: center !important;
+    }
+
+    .premium-col-left,
+    .premium-col-center,
+    .premium-col-right {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .traditional-border-box {
+        padding: 26px 20px !important;
+    }
+
+    .leader-title,
+    .about-banner h1,
+    .page-title,
+    .consultant-hero h1,
+    .healing-header h1 {
+        font-size: 38px !important;
+        line-height: 1.15 !important;
+    }
+
+    .about-banner {
+        padding-top: 45px !important;
+        padding-bottom: 45px !important;
+    }
+
+    .about-banner p {
+        font-size: 17px !important;
+        line-height: 1.5 !important;
+        margin-top: 12px !important;
+        color: #f4caca !important;
+    }
+
+    .golden-photo-frame img,
+    .mentor-img {
+        height: auto !important;
+        max-height: 420px !important;
+        object-fit: cover !important;
+    }
+
+    .premium-col-right,
+    .mata-mini-profile,
+    .pillars-list {
+        text-align: left !important;
+    }
+
+    .pillar-item {
+        align-items: flex-start !important;
+    }
+
+    .banner-container,
+    .booking-card,
+    .footer-container,
+    .mentor-card-premium .row,
+    .info-meta-container {
+        flex-direction: column !important;
+        display: flex !important;
+    }
+
+    .mission-grid,
+    .process-grid,
+    .shorts-grid-system {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 24px !important;
+    }
+
+    .mission-container,
+    .healing-header,
+    .consultant-hero {
+        padding-left: 18px !important;
+        padding-right: 18px !important;
+    }
+
+    .main-title {
+        font-size: 40px !important;
+    }
+
+    .hero-content {
+        padding: 0 18px !important;
+    }
+
+    .mantra-bar h2 {
+        font-size: 14px !important;
+        line-height: 1.5 !important;
+    }
+}
+
+@media(max-width:420px) {
+    .site-logo {
+        font-size: 21px !important;
+    }
+
+    .leader-title,
+    .about-banner h1,
+    .page-title,
+    .consultant-hero h1,
+    .healing-header h1 {
+        font-size: 32px !important;
+    }
+}

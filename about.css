@@ -1,0 +1,2625 @@
+/* ==========================================================================
+   1. GLOBAL RESETS & FOUNDATIONS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffbf5;
+    /* सात्विक क्रीम बैकग्राउंड जो मैरून के साथ खिलता है */
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* पूरे लेआउट को ओवरलैपिंग से बचाने के लिए सेक्शन्स की सेटिंग */
+section,
+header {
+    position: relative;
+    display: block;
+    width: 100%;
+    clear: both;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==========================================================================
+   2. RED HEADER BANNER (Our Foundations)
+   ========================================================================== */
+.about-banner {
+    padding-top: 140px !important;
+    /* फिक्स हेडर के नीचे जगह छोड़ने के लिए */
+    padding-bottom: 70px;
+    background-color: #4a0404;
+    /* डीप रेड / मैरून */
+    background-image: linear-gradient(135deg, #320101 0%, #4a0404 100%);
+    text-align: center;
+    border-bottom: 4px solid #d4af37;
+    /* गोल्डन पट्टी */
+}
+
+.about-banner h1 {
+    font-family: 'Playfair Display', serif;
+    color: #ffffff;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+@media(max-width:768px) {
+
+    .royal-foundations-banner {
+        padding: 25px 15px 40px !important;
+        text-align: center;
+    }
+
+    /* OUR FOUNDATION */
+    .royal-foundations-banner h2 {
+        font-size: 48px !important;
+        line-height: 1.2;
+        margin-bottom: 20px !important;
+    }
+
+    /* subtitle */
+    .section-subtitle {
+        font-size: 18px !important;
+        margin-top: 15px !important;
+        margin-bottom: 30px !important;
+        line-height: 1.6;
+        color: #c77a7a !important;
+    }
+
+    /* Advik Mata ji */
+    .leader-title {
+        font-size: 38px !important;
+        margin-top: 20px !important;
+        line-height: 1.3;
+    }
+
+    .gold-tag {
+        font-size: 14px !important;
+    }
+
+    .subtext-glow {
+        margin-top: 10px;
+        font-size: 16px !important;
+    }
+
+}
+
+.about-banner h1 span {
+    color: #d4af37;
+    /* मैटेलिक गोल्ड */
+}
+
+.about-banner p {
+    color: #aa1111;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+/* ==========================================================================
+   3. PREMIUM 3-COLUMN LEADERSHIP DESIGN (New Decorated Section)
+   ========================================================================== */
+.advik-intro-section {
+    background-color: #fffbf5;
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.container-premium {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1.1fr;
+    /* परफेक्ट 3-कॉलम लेआउट */
+    gap: 45px;
+    align-items: center;
+}
+
+/* कॉलम 1: बायाँ हिस्सा (टेक्स्ट और डबल बॉर्डर) */
+.traditional-border-box {
+    position: relative;
+    padding: 35px;
+    border-left: 3px double #d4af37;
+    /* ट्रेडिशनल लुक के लिए डबल गोल्ड लाइन */
+    border-bottom: 3px double #d4af37;
+}
+
+.traditional-border-box::before {
+    content: '⚜';
+    /* धार्मिक/ट्रेडिशनल कोना सिंबल */
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    color: #d4af37;
+    font-size: 1.6rem;
+}
+
+.gold-tag {
+    color: #4a0404;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 0 0 12px 0;
+}
+
+.leader-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    color: #111111;
+    /* मैट ब्लैक */
+    margin: 0;
+    line-height: 1.2;
+}
+
+.leader-title span {
+    color: #d4af37;
+}
+
+.gold-line-center {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #4a0404, #d4af37);
+    margin: 15px 0;
+}
+
+.subtext-glow {
+    font-style: italic;
+    color: #666666;
+    margin-bottom: 25px;
+    font-size: 1rem;
+}
+
+.highlight-text {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #4a0404;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.main-body-text {
+    color: #333333;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+/* कॉलम 2: बीच का हिस्सा (गोल्डन फोटो फ्रेम) */
+.premium-col-center {
+    display: flex;
+    justify-content: center;
+}
+
+.golden-photo-frame {
+    position: relative;
+    padding: 12px;
+    background: #111111;
+    /* मैट ब्लैक बेस */
+    border: 4px solid #d4af37;
+    /* मैटेलिक गोल्ड बॉर्डर */
+    box-shadow: 0 15px 35px rgba(74, 4, 4, 0.25);
+    /* गहरा लाल ग्लो */
+    transition: transform 0.3s ease;
+}
+
+.golden-photo-frame:hover {
+    transform: scale(1.02);
+}
+
+.golden-photo-frame img {
+    width: 100%;
+    max-width: 320px;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+/* कॉलम 3: दायाँ हिस्सा (माता जी प्रोफाइल और 4 स्तंभ) */
+.premium-col-right {
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #eaddca;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.mata-mini-profile {
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 1px dashed #d4af37;
+    padding-bottom: 15px;
+}
+
+.oval-gold-frame {
+    width: 95px;
+    height: 115px;
+    margin: 0 auto 10px;
+    border-radius: 50% / 40%;
+    /* परफेक्ट ओवल/अंडाकार शेप */
+    border: 3px solid #d4af37;
+    overflow: hidden;
+}
+
+.oval-gold-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mata-mini-profile h3 {
+    font-family: 'Playfair Display', serif;
+    margin: 0;
+    color: #4a0404;
+    font-size: 1.25rem;
+}
+
+/* NAV MENU */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* LINKS */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    transition: .4s;
+    position: relative;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #d4af37;
+}
+
+/* underline effect */
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -6px;
+    background: #d4af37;
+    transition: .4s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* right section */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* donate button */
+
+.donate-btn {
+    background: #d4af37;
+    color: #4a0000;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.donate-btn:hover {
+    transform: translateY(-3px);
+    background: #e6c454;
+    box-shadow: 0 0 20px rgba(212, 175, 55, .5);
+}
+
+
+/* MOBILE */
+.container-premium {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.premium-col-left {
+    flex: 1;
+}
+
+.premium-image {
+    flex: 1;
+    text-align: center;
+}
+
+.leadership-card {
+    flex: 1;
+}
+
+.premium-image img {
+    width: 100%;
+    max-width: 420px;
+    border: 8px solid #d4a62a;
+    padding: 8px;
+}
+
+/* Mobile */
+@media(max-width:768px) {
+
+    .container-premium {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .leader-title {
+        font-size: 35px;
+    }
+
+    .highlight-text {
+        font-size: 20px;
+    }
+
+    .main-body-text {
+        text-align: justify;
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .nav-menu {
+        position: absolute;
+        top: 85px;
+        left: -100%;
+
+        width: 100%;
+        background: #650000;
+
+        flex-direction: column;
+        padding: 30px;
+
+        transition: .5s;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .nav-actions {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+}
+
+nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 18px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #d4af37;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+#google_translate_element {
+    min-width: 180px;
+}
+
+.donate-btn {
+    background: #d4af37;
+    color: #111111;
+    border: none;
+    padding: 12px 26px;
+    font-weight: 700;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.donate-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 28px rgba(212, 175, 55, 0.24);
+}
+
+.profile-sub {
+    font-size: 0.8rem;
+    color: #d4af37;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* 4 पिलर्स की लिस्ट */
+.pillars-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.pillar-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 8px;
+    transition: background 0.2s;
+}
+
+.pillar-item:hover {
+    background-color: #fffbf5;
+}
+
+.pillar-icon {
+    font-size: 1.4rem;
+    background: #4a0404;
+    color: #ffffff;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    /* शार्प सीधे कोने */
+    border: 1px solid #d4af37;
+    flex-shrink: 0;
+}
+
+.pillar-info h4 {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #111111;
+    font-weight: 600;
+}
+
+.pillar-info p {
+    margin: 2px 0 0 0;
+    font-size: 0.8rem;
+    color: #666666;
+}
+
+/* ==========================================================================
+   4. BOARD OF TRUSTEES SECTION (Flip Cards)
+   ========================================================================== */
+.trustee-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+.section-title span {
+    color: #4a0404;
+}
+
+.underline {
+    width: 70px;
+    height: 3px;
+    background-color: #d4af37;
+    margin: 0 auto 40px auto;
+}
+
+/* ग्रिड लेआउट - एकदम सीधा एलाइनमेंट */
+.flip-card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+/* मुख्य फ्लिप कार्ड */
+.flip-card {
+    background-color: transparent;
+    width: 280px;
+    height: 360px;
+    perspective: 1000px;
+    /* 3D फ्लिप गहराई के लिए जरूरी */
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s ease-in-out;
+    transform-style: preserve-3d;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    border: 1px solid #eaddca;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* कार्ड का फ्रंट - मैट ब्लैक थीम */
+.flip-card-front {
+    background-color: #111111;
+    color: #ffffff;
+}
+
+.flip-card-front img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid #d4af37;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.card-name {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #d4af37;
+}
+
+/* कार्ड का बैक - डीप रेड थीम */
+.flip-card-back {
+    background-color: #4a0404;
+    color: #ffffff;
+    transform: rotateY(180deg);
+}
+
+.flip-card-back h3 {
+    color: #d4af37;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 5px;
+}
+
+.flip-card-back .role {
+    font-size: 0.85rem;
+    color: #ffcccc;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.navbar {
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+
+    background: #650000;
+
+    border-bottom: 3px solid #d4af37;
+
+    padding: 18px 0;
+}
+
+.nav-container {
+
+    width: 90%;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flip-card-back .desc {
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* ================= YOUTUBE SHORTS SECTION CSS ================= */
+
+.shorts-section {
+    background-color: #111111;
+    /* रिच मैट ब्लैक बैकग्राउंड */
+    padding: 70px 0;
+    width: 100%;
+    clear: both;
+    box-sizing: border-box;
+}
+
+.shorts-header-container {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.sub-heading-traditional {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    color: #d4af37;
+    /* मैटेलिक गोल्ड */
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.shorts-section .section-title {
+    font-family: 'Playfair Display', serif;
+    color: #ffffff;
+    font-size: 2.6rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.line-divider {
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    margin: 15px auto 0 auto;
+}
+
+/* 3-कॉलम ग्रिड लेआउट - एकदम सीधा अलाइनमेंट */
+.shorts-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* शॉर्ट बॉक्स कंटेनर - स्ट्रेट शार्प कोने */
+.short-box {
+    background-color: #1a1a1a;
+    border: 1px solid #4a0404;
+    /* डीप रेड बॉर्डर */
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.short-box:hover {
+    transform: translateY(-5px);
+    border-color: #d4af37;
+    /* होवर पर गोल्डन बॉर्डर */
+}
+
+/* आईफ्रेम रैपर जो वीडियो को 9:16 रेशियो में रखेगा */
+.video-iframe-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 177.77%;
+    /* 9:16 Aspect Ratio (Shorts के लिए परफेक्ट वर्टिकल साइज) */
+    background-color: #000000;
+}
+
+.video-iframe-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* वीडियो के नीचे की टेक्स्ट इंफॉर्मेशन */
+.short-info {
+    padding: 20px;
+    background-color: #1a1a1a;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-top: 1px solid #4a0404;
+    /* वीडियो प्लेयर के नीचे बारीक रेड लाइन */
+}
+
+.short-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #a3a3a3;
+    margin-bottom: 12px;
+}
+
+.short-meta span i {
+    color: #d4af37;
+    margin-right: 5px;
+}
+
+.short-info h3 {
+    font-family: 'Playfair Display', serif;
+    color: #ffffff;
+    font-size: 1.3rem;
+    margin: 0 0 8px 0;
+    font-weight: 600;
+}
+
+.short-info p {
+    color: #d4af37;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* मोबाइल स्क्रीन के लिए रिस्पॉन्सिव सेटिंग */
+@media (max-width: 768px) {
+    .shorts-container {
+        grid-template-columns: 1fr;
+        padding: 0 10px;
+    }
+}
+
+/* ==========================================================================
+   PREMIUM MARBLE THEME & SHORT GRID SECTION
+   ========================================================================== */
+
+/* पूरे रैपर का बैकग्राउंड - रिच क्रीम/गोल्डन टेक्सचर लुक */
+.premium-page-wrapper {
+    background-color: #f7f1e5;
+    background-image: radial-gradient(#ffffff 20%, transparent 20%), radial-gradient(#ffffff 20%, transparent 20%);
+    background-size: 8px 8px;
+    background-position: 0 0, 4px 4px;
+    width: 100%;
+    clear: both;
+    box-sizing: border-box;
+}
+
+/* CONTAINER RESET */
+.premium-page-wrapper .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ================= A. BANNER GRAPHICS WITH COUNTERS ================= */
+.foundations-banner-section {
+    padding: 60px 0 30px 0;
+    width: 100%;
+}
+
+/* 3-कॉलम ग्रिड जो काउंटर और प्रोफाइल को एक सीध में रखता है */
+.banner-grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+/* काउंटर्स की स्टाइलिंग - बिना किसी गोलाई के एकदम स्ट्रेट */
+.counter-column-box {
+    padding: 20px;
+}
+
+.counter-column-box .counter-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #b08d57;
+    /* डार्क मैटेलिक गोल्ड */
+    display: block;
+    line-height: 1;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.counter-column-box .counter-label {
+    font-family: 'Poppins', sans-serif;
+    color: #111111;
+    /* मैट ब्लैक टेक्स्ट */
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* बीच का मुख्य प्रोफाइल कॉलम */
+.center-profile-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* माता जी की फोटो का बड़ा गोल्डन फ्रेम */
+.mataji-main-frame {
+    width: 100%;
+    max-width: 380px;
+    height: 240px;
+    border: 4px solid #b08d57;
+    /* मैटेलिक गोल्ड बॉर्डर */
+    padding: 6px;
+    background-color: #111111;
+    /* मैट ब्लैक बेस */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    margin-bottom: 20px;
+}
+
+.mataji-main-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* टाइटल्स की स्टाइलिंग */
+.banner-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #4a0404;
+    /* डीप रेड/मैरून */
+    font-weight: 700;
+    margin: 0 0 5px 0;
+    letter-spacing: 1px;
+}
+
+.banner-sub-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #555555;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* ================= B. NEW SHORTS CARD DESIGN ================= */
+.shorts-section-new {
+    padding: 40px 0 80px 0;
+}
+
+.shorts-header-container {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sub-heading-traditional {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    color: #4a0404;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.shorts-section-new .section-title {
+    font-family: 'Playfair Display', serif;
+    color: #111111;
+    font-size: 2.5rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.line-divider {
+    width: 100px;
+    height: 3px;
+    background: #b08d57;
+    margin: 12px auto 0 auto;
+}
+
+/* 3-कॉलम वीडियो ग्रिड */
+.shorts-grid-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+/* प्रीमियम शॉर्ट कार्ड - सीधे शार्प कोने और मैट ब्लैक कॉम्बिनेशन */
+.premium-short-card {
+    background-color: #111111;
+    /* मैट ब्लैक कार्ड बेस */
+    border: 1px solid #b08d57;
+    /* गोल्डन बॉर्डर */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.premium-short-card:hover {
+    transform: translateY(-5px);
+}
+
+/* वीडियो का रैपर (9:16 Ratio) */
+.video-iframe-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 177.77%;
+    /* शॉर्ट्स के लिए परफेक्ट वर्टिकल साइज */
+    background-color: #000000;
+}
+
+.video-iframe-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* कार्ड के नीचे का टेक्स्ट ब्लॉक */
+.short-info-box {
+    padding: 20px;
+    background-color: #111111;
+    border-top: 1px solid #b08d57;
+}
+
+.short-meta-data {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #a3a3a3;
+    margin-bottom: 10px;
+}
+
+.short-meta-data span i {
+    color: #b08d57;
+    margin-right: 5px;
+}
+
+.short-info-box h3 {
+    font-family: 'Playfair Display', serif;
+    color: #ffffff;
+    /* वाइट हेडिंग मैट ब्लैक पर */
+    font-size: 1.25rem;
+    margin: 0 0 6px 0;
+    font-weight: 600;
+}
+
+.short-info-box p {
+    font-family: 'Poppins', sans-serif;
+    color: #b08d57;
+    /* गोल्डन सबटेक्स्ट */
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* ================= RESPONSIVE LAYOUT FOR MOBILE ================= */
+@media (max-width: 992px) {
+    .banner-grid-layout {
+        grid-template-columns: 1fr;
+        /* टैबलेट और मोबाइल पर सब सीधा एक के नीचे एक हो जाएगा */
+        gap: 30px;
+    }
+
+    .left-align {
+        order: 2;
+    }
+
+    .center-profile-column {
+        order: 1;
+    }
+
+    .right-align {
+        order: 3;
+    }
+}
+
+@media (max-width: 768px) {
+    .shorts-grid-layout {
+        grid-template-columns: 1fr;
+        padding: 0 10px;
+    }
+
+    .shorts-section-new .section-title {
+        font-size: 2rem;
+    }
+}
+
+/* ==========================================================================
+   ROYAL GOLDEN MARBLE BANNER & SHORTS CSS FIX
+   ========================================================================== */
+
+/* ग्लोबल रैपर जो पूरे विड्थ को संभालेगा */
+.main-homepage-wrapper {
+    width: 100%;
+    clear: both;
+    box-sizing: border-box;
+}
+
+/* ================= 1. ROYAL BANNER STYLE (TOP) ================= */
+.royal-foundations-banner {
+    background-color: #fcf8f2;
+    /* प्रीमियम सात्विक क्रीम बेस */
+    /* लाइट रॉयल टेक्सचर पैटर्न */
+    background-image: radial-gradient(#eaddca 1px, transparent 1px), radial-gradient(#eaddca 1px, #fcf8f2 1px);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+    padding: 60px 0;
+    width: 100%;
+    border-bottom: 2px solid #b08d57;
+}
+
+.royal-foundations-banner .banner-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1.6fr 1fr;
+    /* परफेक्ट 3-कॉलम अलाइनमेंट */
+    align-items: center;
+    gap: 15px;
+}
+
+/* काउंटर्स की डिज़ाइन - परफेक्ट सीधे शार्प कोने */
+.banner-counter-card {
+    padding: 10px;
+}
+
+.banner-counter-card .gold-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.8rem;
+    font-weight: 700;
+    color: #b08d57;
+    /* रॉयल गोल्ड */
+    display: block;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.banner-counter-card .counter-lbl {
+    font-family: 'Poppins', sans-serif;
+    color: #111111;
+    /* मैट ब्लैक */
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* सेंटर फोटो और टेक्स्ट लेआउट */
+.banner-profile-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* माता जी की फोटो का भव्य मैटेलिक गोल्ड फ्रेम */
+.royal-gold-photo-frame {
+    width: 100%;
+    max-width: 400px;
+    height: 230px;
+    border: 4px solid #b08d57;
+    /* मैटेलिक गोल्ड */
+    padding: 6px;
+    background-color: #111111;
+    /* मैट ब्लैक इनर बेस */
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    margin-bottom: 20px;
+}
+
+.royal-gold-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.royal-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.3rem;
+    color: #4a0404;
+    /* डीप रेड / मैरून */
+    font-weight: 700;
+    margin: 0 0 5px 0;
+    letter-spacing: 1px;
+}
+
+.royal-sub-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #444444;
+    font-size: 1.15rem;
+    margin: 0;
+}
+
+/* ================= 2. PREMIUM SHORTS STYLE (BOTTOM) ================= */
+.premium-shorts-section {
+    background-color: #111111;
+    /* रिच मैट ब्लैक बैकग्राउंड */
+    padding: 70px 0;
+    width: 100%;
+}
+
+.premium-shorts-section .shorts-container-box {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.shorts-header-wrapper {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.traditional-tag {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    color: #b08d57;
+    /* गोल्डन शेड */
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.shorts-main-title {
+    font-family: 'Playfair Display', serif;
+    color: #ffffff;
+    /* मैट ब्लैक पर खिलता हुआ वाइट */
+    font-size: 2.6rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.gold-divider-line {
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #b08d57, transparent);
+    margin: 15px auto 0 auto;
+}
+
+/* 3-कॉलम का एकदम सीधा ग्रिड */
+.shorts-grid-system {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    justify-content: center;
+}
+
+/* शॉर्ट कार्ड डिज़ाइन - परफेक्ट सीधे स्ट्रेट कोने */
+.royal-short-card {
+    background-color: #1a1a1a;
+    border: 1px solid #4a0404;
+    /* डीप रेड बॉर्डर */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.royal-short-card:hover {
+    transform: translateY(-5px);
+    border-color: #b08d57;
+    /* होवर पर गोल्ड बॉर्डर */
+}
+
+/* यूट्यूब आईफ्रेम का रेशियो (9:16 Shorts Ratio) */
+.iframe-video-container {
+    position: relative;
+    width: 100%;
+    padding-top: 177.77%;
+    /* मोबाइल वीडियो जैसा लंबा और एकदम सीधा */
+    background-color: #000000;
+}
+
+.iframe-video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* कार्ड का टेक्स्ट डिटेल्स */
+.royal-short-details {
+    padding: 22px;
+    background-color: #cae325;
+    border-top: 1px solid #4a0404;
+}
+
+/* ==========================================================================
+   ROYAL GOLDEN MARBLE BANNER & SHORTS BRIGHT FIX
+   ========================================================================== */
+
+/* ग्लोबल रैपर */
+.main-homepage-wrapper {
+    width: 100%;
+    clear: both;
+    box-sizing: border-box;
+}
+
+/* ================= 1. ROYAL BANNER STYLE (TOP) ================= */
+.royal-foundations-banner {
+    background-color: #fcf8f2;
+    /* प्रीमियम सात्विक क्रीम बेस */
+    background-image: radial-gradient(#eaddca 1px, transparent 1px), radial-gradient(#eaddca 1px, #fcf8f2 1px);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+    padding: 60px 0 40px 0;
+    width: 100%;
+    border-bottom: 1px solid #eaddca;
+}
+
+.royal-foundations-banner .banner-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1.6fr 1fr;
+    align-items: center;
+    gap: 15px;
+}
+
+.banner-counter-card {
+    padding: 10px;
+}
+
+.banner-counter-card .gold-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.8rem;
+    font-weight: 700;
+    color: #b08d57;
+    /* रॉयल गोल्ड */
+    display: block;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.banner-counter-card .counter-lbl {
+    font-family: 'Poppins', sans-serif;
+    color: #4a0404;
+    /* गहरा लाल */
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.banner-profile-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* माता जी का फ्रेम */
+.royal-gold-photo-frame {
+    width: 100%;
+    max-width: 400px;
+    height: 230px;
+    border: 4px solid #b08d57;
+    padding: 6px;
+    background-color: #4a0404;
+    /* इनर बेस को डीप मैरून किया */
+    box-shadow: 0 12px 30px rgba(74, 4, 4, 0.15);
+    margin-bottom: 20px;
+}
+
+.royal-gold-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.royal-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.3rem;
+    color: #4a0404;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+    letter-spacing: 1px;
+}
+
+.royal-sub-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #555555;
+    font-size: 1.15rem;
+    margin: 0;
+}
+
+/* ================= 2. NEW BRIGHT SHORTS STYLE (BOTTOM) ================= */
+.premium-shorts-section {
+    background-color: #fcf8f2;
+    /* ब्लैक हटाकर यहाँ भी भव्य चमकीला गोल्डन-क्रीम लुक दिया */
+    background-image: radial-gradient(#eaddca 1px, transparent 1px), radial-gradient(#eaddca 1px, #fcf8f2 1px);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+    padding: 40px 0 80px 0;
+    width: 100%;
+}
+
+.premium-shorts-section .shorts-container-box {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.shorts-header-wrapper {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.traditional-tag {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    color: #b08d57;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.shorts-main-title {
+    font-family: 'Playfair Display', serif;
+    color: #4a0404;
+    /* टाइटल अब वाइट की जगह डीप मैरून दिखेगा */
+    font-size: 2.6rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.gold-divider-line {
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #b08d57, transparent);
+    margin: 15px auto 0 auto;
+}
+
+/* 3-कॉलम का एकदम सीधा ग्रिड */
+.shorts-grid-system {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    justify-content: center;
+}
+
+/* शॉर्ट्स कार्ड - अब डीप मैरून थीम में जो गोल्डन बैकग्राउंड पर खिलेगा */
+.royal-short-card {
+    background-color: #4a0404;
+    /* शानदार गहरा लाल/मैरून रंग */
+    border: 2px solid #b08d57;
+    /* मैटेलिक गोल्डन बॉर्डर */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(74, 4, 4, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.royal-short-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(176, 141, 87, 0.4);
+    /* होवर पर गोल्डन ग्लो */
+}
+
+/* वीडियो कंटेनर */
+.iframe-video-container {
+    position: relative;
+    width: 100%;
+    padding-top: 177.77%;
+    background-color: #000000;
+}
+
+.iframe-video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* कार्ड टेक्स्ट इंफॉर्मेशन */
+.royal-short-details {
+    padding: 22px;
+    background-color: #4a0404;
+    /* गहरा मैरून */
+    border-top: 1px solid #b08d57;
+}
+
+.meta-links {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #ffcccc;
+    margin-bottom: 12px;
+}
+
+.meta-links span i {
+    color: #b08d57;
+    margin-right: 5px;
+}
+
+.royal-short-details h3 {
+    font-family: 'Playfair Display', serif;
+    color: #ffffff;
+    /* मैरून बैकग्राउंड पर साफ़ वाइट हेडिंग */
+    font-size: 1.35rem;
+    margin: 0 0 8px 0;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.royal-short-details p {
+    font-family: 'Poppins', sans-serif;
+    color: #b08d57;
+    /* गोल्डन सबटेक्स्ट */
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* रिस्पॉन्सिव */
+@media (max-width: 992px) {
+    .royal-foundations-banner .banner-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .text-left {
+        order: 2;
+    }
+
+    .banner-profile-center {
+        order: 1;
+    }
+
+    .text-right {
+        order: 3;
+    }
+}
+
+@media (max-width: 768px) {
+    .shorts-grid-system {
+        grid-template-columns: 1fr;
+        padding: 0 10px;
+    }
+
+    .shorts-main-title {
+        font-size: 2.1rem;
+    }
+}
+
+/* ==========================================================================
+   BRIGHT ROYAL GOLDEN BACKGROUND WITH DEEP MAROON SHORTS
+   ========================================================================== */
+
+.premium-shorts-section {
+    /* Pure black ko hata kar yahan bhavya chamkila royal cream/gold texture diya hai */
+    background-color: #fcf8f2;
+    background-image: radial-gradient(#eaddca 1px, transparent 1px), radial-gradient(#eaddca 1px, #fcf8f2 1px);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+    padding: 60px 0 90px 0;
+    width: 100%;
+    clear: both;
+    box-sizing: border-box;
+}
+
+.premium-shorts-section .shorts-container-box {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.shorts-header-wrapper {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.traditional-tag {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    color: #b08d57;
+    /* Metallic Gold */
+    font-size: 1.25rem;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.shorts-main-title {
+    font-family: 'Playfair Display', serif;
+    color: #4a0404;
+    /* Title text ko white se badal kar Deep Maroon kiya */
+    font-size: 2.7rem;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.gold-divider-line {
+    width: 140px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #b08d57, transparent);
+    margin: 15px auto 0 auto;
+}
+
+/* 3-Column Grid System - Ekdum seedha alignment */
+.shorts-grid-system {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    justify-content: center;
+}
+
+/* Short Card - Ghaada Lal (Deep Maroon) Card with sharp straight edges */
+.royal-short-card {
+    background-color: #4a0404;
+    /* Shandar Deep Maroon Base */
+    border: 2px solid #b08d57;
+    /* Elegant Metallic Golden Border */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 12px 25px rgba(74, 4, 4, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover style par halka sa golden glow aayega */
+.royal-short-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(176, 141, 87, 0.35);
+}
+
+/* Video Player Wrapper (Perfect 9:16 Shorts Vertical Ratio) */
+.iframe-video-container {
+    position: relative;
+    width: 100%;
+    padding-top: 177.77%;
+    /* Ekdum mobile size jaisa vertical player */
+    background-color: #000000;
+}
+
+.iframe-video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Card details section at the bottom */
+.royal-short-details {
+    padding: 22px;
+    background-color: #4a0404;
+    /* Deep Maroon text container */
+    border-top: 1px solid #b08d57;
+    /* Fine line separating video and text */
+}
+
+.meta-links {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #fcece0;
+    margin-bottom: 12px;
+    opacity: 0.85;
+}
+
+.meta-links span i {
+    color: #b08d57;
+    /* Golden Icon */
+    margin-right: 6px;
+}
+
+.royal-short-details h3 {
+    font-family: 'Playfair Display', serif;
+    color: #ffffff;
+    /* Maroon par khilta hua clean white text */
+    font-size: 1.35rem;
+    margin: 0 0 8px 0;
+    font-weight: 600;
+}
+
+.royal-short-details p {
+    font-family: 'Poppins', sans-serif;
+    color: #b08d57;
+    /* Golden Sub-text */
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* Mobile Screens Optimization */
+@media (max-width: 768px) {
+    .shorts-grid-system {
+        grid-template-columns: 1fr;
+        padding: 0 10px;
+    }
+
+    .shorts-main-title {
+        font-size: 2.2rem;
+    }
+
+    .premium-shorts-section {
+        padding: 40px 0 60px 0;
+    }
+}
+
+/* ==========================================================================
+   OFFICIAL THUMBNAIL OVERLAY SYSTEM FOR SHORTS
+   ========================================================================== */
+
+.premium-shorts-section {
+    background-color: #fcf8f2;
+    background-image: radial-gradient(#eaddca 1px, transparent 1px), radial-gradient(#eaddca 1px, #fcf8f2 1px);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+    padding: 60px 0 90px 0;
+    width: 100%;
+}
+
+.shorts-container-box {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.shorts-header-wrapper {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.traditional-tag {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    color: #b08d57;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.shorts-main-title {
+    font-family: 'Playfair Display', serif;
+    color: #4a0404;
+    font-size: 2.7rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.gold-divider-line {
+    width: 140px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #b08d57, transparent);
+    margin: 15px auto 0 auto;
+}
+
+.shorts-grid-system {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    justify-content: center;
+}
+
+/* शार्प कॉर्नर वाला डीप मैरून कार्ड */
+.royal-short-card {
+    background-color: #4a0404;
+    border: 2px solid #b08d57;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 12px 25px rgba(74, 4, 4, 0.15);
+    position: relative;
+}
+
+/* Mobile Responsive Fix */
+
+@media screen and (max-width:768px) {
+
+    .about-container {
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+
+    .about-content {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+        line-height: 1.4;
+    }
+
+    .about-content p {
+        font-size: 18px;
+        line-height: 1.8;
+    }
+
+    /* black vertical strip remove on mobile */
+
+    .black-line,
+    .vertical-line {
+        display: none;
+    }
+
+}
+
+/* 9:16 वर्टिकल प्लेयर रेशियो */
+.iframe-video-container {
+    position: relative;
+    width: 100%;
+    padding-top: 177.77%;
+    background-color: #000000;
+}
+
+.iframe-video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* पोस्टर ओवरले जो वीडियो प्लेयर के एरर को छुपाएगा */
+.video-poster-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 5;
+    cursor: pointer;
+}
+
+.video-poster-overlay img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ट्रेडिशनल प्ले बटन */
+.custom-play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 65px;
+    height: 65px;
+    background-color: rgba(74, 4, 4, 0.95);
+    border: 3px solid #b08d57;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.custom-play-button::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+    border-style: solid;
+    border-width: 10px 0 10px 18px;
+    border-color: transparent transparent transparent #b08d57;
+}
+
+.video-poster-overlay:hover .custom-play-button {
+    transform: translate(-50%, -50%) scale(1.1);
+    background-color: #4a0404;
+}
+
+/* कार्ड टेक्स्ट विवरण */
+.royal-short-details {
+    padding: 22px;
+    background-color: #4a0404;
+    border-top: 1px solid #b08d57;
+}
+
+.meta-links {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #fcece0;
+    margin-bottom: 12px;
+}
+
+.meta-links span i {
+    color: #b08d57;
+    margin-right: 6px;
+}
+
+.royal-short-details h3 {
+    font-family: 'Playfair Display', serif;
+    color: #ffffff;
+    font-size: 1.35rem;
+    margin: 0 0 8px 0;
+    font-weight: 600;
+}
+
+.royal-short-details p {
+    font-family: 'Poppins', sans-serif;
+    color: #b08d57;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .shorts-grid-system {
+        grid-template-columns: 1fr;
+    }
+}
+
+.meta-links {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #a3a3a3;
+    margin-bottom: 12px;
+}
+
+.meta-links span i {
+    color: #b08d57;
+    margin-right: 5px;
+}
+
+.royal-short-details h3 {
+    font-family: 'Playfair Display', serif;
+    color: #ffffff;
+    font-size: 1.35rem;
+    margin: 0 0 8px 0;
+    font-weight: 600;
+}
+
+.royal-short-details p {
+    font-family: 'Poppins', sans-serif;
+    color: #b08d57;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 992px) {
+    .royal-foundations-banner .banner-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .text-left {
+        order: 2;
+    }
+
+    .banner-profile-center {
+        order: 1;
+    }
+
+    .text-right {
+        order: 3;
+    }
+}
+
+@media (max-width: 768px) {
+    .shorts-grid-system {
+        grid-template-columns: 1fr;
+        padding: 0 10px;
+    }
+
+    .shorts-main-title {
+        font-size: 2.1rem;
+    }
+}
+
+/* FOOTER */
+.site-footer {
+    background: linear-gradient(to right, #1b1b1b, #2b1d0f);
+    color: white;
+    padding-top: 60px;
+    margin-top: 50px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-bottom: 40px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Logo */
+.footer-logo {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.gold-text {
+    color: #f4c430;
+}
+
+.footer-tagline {
+    color: #ddd;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Social Icons */
+
+.footer-socials {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-socials a img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: .4s;
+    border: 2px solid transparent;
+}
+
+.footer-socials a img:hover {
+    transform: translateY(-5px);
+    border: 2px solid #f4c430;
+}
+
+/* Heading */
+
+.footer-section h3 {
+    color: #f4c430;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* Links */
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+    color: #ddd;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.footer-links ul li a:hover {
+    color: #f4c430;
+    padding-left: 8px;
+}
+
+/* Contact */
+
+.contact-item {
+    margin-bottom: 15px;
+    color: #ddd;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon {
+    font-size: 18px;
+}
+
+/* Bottom */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    padding: 20px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media(max-width:768px) {
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-socials {
+        justify-content: center;
+    }
+
+    .contact-item {
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================================================
+   FINAL RESPONSIVE NAVBAR + MOBILE FIX
+   Paste-safe: overrides older duplicate navbar rules
+   ========================================================= */
+
+.site-navbar,
+.site-navbar * {
+    box-sizing: border-box;
+}
+
+.site-navbar {
+    width: 100% !important;
+    position: sticky !important;
+    top: 0 !important;
+    left: 0 !important;
+    z-index: 99999 !important;
+    background: #5b0013 !important;
+    border-bottom: 3px solid #d4af37 !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .22) !important;
+}
+
+.site-nav-inner {
+    width: 90% !important;
+    max-width: 1400px !important;
+    min-height: 92px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 24px !important;
+}
+
+.site-logo {
+    color: #fff !important;
+    text-decoration: none !important;
+    font-family: 'Cinzel', 'Playfair Display', serif !important;
+    font-size: 32px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1px !important;
+    white-space: nowrap !important;
+}
+
+.site-logo span {
+    color: #d4af37 !important;
+}
+
+.site-nav-panel {
+    display: flex !important;
+    align-items: center !important;
+    gap: 30px !important;
+}
+
+.site-nav-links {
+    display: flex !important;
+    align-items: center !important;
+    gap: 30px !important;
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.site-nav-links li {
+    list-style: none !important;
+    margin: 0 !important;
+}
+
+.site-nav-links a {
+    color: #fff !important;
+    text-decoration: none !important;
+    text-transform: uppercase !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    letter-spacing: .5px !important;
+}
+
+.site-nav-links a:hover,
+.site-nav-links a.active {
+    color: #d4af37 !important;
+}
+
+.site-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 18px !important;
+}
+
+.site-donate {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 48px !important;
+    padding: 0 28px !important;
+    border-radius: 999px !important;
+    background: #d4af37 !important;
+    color: #2b0000 !important;
+    text-decoration: none !important;
+    font-weight: 900 !important;
+    text-transform: uppercase !important;
+    letter-spacing: .5px !important;
+    border: 0 !important;
+}
+
+.site-menu-btn {
+    display: none !important;
+    width: 46px !important;
+    height: 42px !important;
+    border: 2px solid #d4af37 !important;
+    border-radius: 10px !important;
+    background: transparent !important;
+    cursor: pointer !important;
+    padding: 8px !important;
+}
+
+.site-menu-btn span {
+    display: block !important;
+    width: 100% !important;
+    height: 3px !important;
+    background: #fff !important;
+    border-radius: 10px !important;
+    margin: 5px 0 !important;
+    transition: .3s ease !important;
+}
+
+.site-menu-btn.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg) !important;
+}
+
+.site-menu-btn.active span:nth-child(2) {
+    opacity: 0 !important;
+}
+
+.site-menu-btn.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg) !important;
+}
+
+/* Google translator clean */
+#google_translate_element {
+    min-width: 140px !important;
+}
+
+.goog-te-gadget {
+    font-size: 0 !important;
+}
+
+.goog-te-gadget .goog-te-combo {
+    max-width: 160px !important;
+    width: 160px !important;
+    padding: 8px 10px !important;
+    border-radius: 8px !important;
+    border: 1px solid #d4af37 !important;
+    background: #fff !important;
+    color: #3b0000 !important;
+    font-size: 13px !important;
+}
+
+/* Hide old navbars if they remained anywhere */
+.navbar:not(.site-navbar),
+.main-nav,
+.nav-menu,
+header:not(.site-navbar):has(.nav-container) {
+    display: none !important;
+}
+
+/* If old index hero had fixed-header margin, remove it with sticky navbar */
+.hero-section {
+    margin-top: 0 !important;
+}
+
+/* Homepage mantra bar directly under navbar */
+.mantra-bar {
+    top: 0 !important;
+}
+
+/* General responsive content safety */
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+/* Mobile */
+@media(max-width:768px) {
+
+    .site-nav-inner {
+        width: 100% !important;
+        min-height: 92px !important;
+        padding: 0 18px !important;
+    }
+
+    .site-logo {
+        font-size: 24px !important;
+        line-height: 1.1 !important;
+    }
+
+    .site-menu-btn {
+        display: block !important;
+        flex-shrink: 0 !important;
+    }
+
+    .site-nav-panel {
+        display: none !important;
+        position: absolute !important;
+        top: 92px !important;
+        left: 0 !important;
+        width: 100% !important;
+        background: #5b0013 !important;
+        border-top: 2px solid #d4af37 !important;
+        padding: 22px 18px 26px !important;
+        text-align: center !important;
+        box-shadow: 0 14px 28px rgba(0, 0, 0, .28) !important;
+    }
+
+    .site-nav-panel.active {
+        display: block !important;
+    }
+
+    .site-nav-links {
+        flex-direction: column !important;
+        gap: 0 !important;
+        width: 100% !important;
+    }
+
+    .site-nav-links a {
+        display: block !important;
+        width: 100% !important;
+        padding: 13px 10px !important;
+        font-size: 17px !important;
+        border-bottom: 1px solid rgba(255, 255, 255, .14) !important;
+    }
+
+    .site-actions {
+        margin-top: 18px !important;
+        flex-direction: column !important;
+        gap: 14px !important;
+        justify-content: center !important;
+    }
+
+    #google_translate_element,
+    .goog-te-gadget .goog-te-combo {
+        width: 100% !important;
+        max-width: 230px !important;
+        margin: 0 auto !important;
+    }
+
+    .site-donate {
+        min-height: 46px !important;
+        padding: 0 34px !important;
+    }
+
+    .container,
+    .nav-container {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .container-premium {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 28px !important;
+        padding: 0 18px !important;
+        text-align: center !important;
+    }
+
+    .premium-col-left,
+    .premium-col-center,
+    .premium-col-right {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .traditional-border-box {
+        padding: 26px 20px !important;
+    }
+
+    .leader-title,
+    .about-banner h1,
+    .page-title,
+    .consultant-hero h1,
+    .healing-header h1 {
+        font-size: 38px !important;
+        line-height: 1.15 !important;
+    }
+
+    .about-banner {
+        padding-top: 45px !important;
+        padding-bottom: 45px !important;
+    }
+
+    .about-banner p {
+        font-size: 17px !important;
+        line-height: 1.5 !important;
+        margin-top: 12px !important;
+        color: #f4caca !important;
+    }
+
+    .golden-photo-frame img,
+    .mentor-img {
+        height: auto !important;
+        max-height: 420px !important;
+        object-fit: cover !important;
+    }
+
+    .premium-col-right,
+    .mata-mini-profile,
+    .pillars-list {
+        text-align: left !important;
+    }
+
+    .pillar-item {
+        align-items: flex-start !important;
+    }
+
+    .banner-container,
+    .booking-card,
+    .footer-container,
+    .mentor-card-premium .row,
+    .info-meta-container {
+        flex-direction: column !important;
+        display: flex !important;
+    }
+
+    .mission-grid,
+    .process-grid,
+    .shorts-grid-system {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 24px !important;
+    }
+
+    .mission-container,
+    .healing-header,
+    .consultant-hero {
+        padding-left: 18px !important;
+        padding-right: 18px !important;
+    }
+
+    @media(max-width:768px) {
+
+        .site-menu-btn {
+            display: block;
+            z-index: 9999;
+        }
+
+        .site-nav-panel {
+
+            display: none;
+
+            position: absolute;
+
+            top: 92px;
+
+            left: 0;
+
+            width: 100%;
+
+            background: #5b0013;
+
+            padding: 20px;
+
+        }
+
+        /* translator */
+
+        #google_translate_element {
+
+            min-width: 140px;
+
+        }
+
+        .goog-te-gadget {
+
+            font-size: 0 !important;
+
+        }
+
+        .site-navbar {
+            width: 100%;
+            height: 92px;
+            background: #5b0013;
+            border-bottom: 3px solid #d4af37;
+            position: sticky;
+            top: 0;
+            left: 0;
+            z-index: 99999;
+        }
+
+        .site-nav-inner {
+            width: 90%;
+            max-width: 1400px;
+            height: 92px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .site-logo {
+            font-family: 'Cinzel', serif;
+            font-size: 34px;
+            font-weight: 800;
+            color: #fff;
+            text-decoration: none;
+            letter-spacing: 1px;
+            white-space: nowrap;
+            animation: logoGlow 2s infinite alternate;
+        }
+
+        .site-logo span {
+            color: #d4af37;
+        }
+
+        .goog-te-combo {
+
+            padding: 8px 10px;
+
+            border-radius: 10px;
+
+            border: 1px solid #d4af37;
+
+            background: #fff;
+
+            color: #5b0013;
+
+            font-weight: 600;
+
+            width: 150px;
+        }
+
+        .site-nav-panel.active {
+
+            display: block;
+
+        }
+
+        .site-nav-links {
+
+            flex-direction: column;
+
+            gap: 20px;
+        }
+
+        .site-actions {
+
+            flex-direction: column;
+
+            margin-top: 20px;
+        }
+
+    }
+
+    .main-title {
+        font-size: 40px !important;
+    }
+
+    .hero-content {
+        padding: 0 18px !important;
+    }
+
+    .mantra-bar h2 {
+        font-size: 14px !important;
+        line-height: 1.5 !important;
+    }
+}
+
+@media(max-width:420px) {
+    .site-logo {
+        font-size: 21px !important;
+    }
+
+    .leader-title,
+    .about-banner h1,
+    .page-title,
+    .consultant-hero h1,
+    .healing-header h1 {
+        font-size: 32px !important;
+    }
+}
+
+@media(max-width:768px) {
+    .site-menu-btn {
+        display: block !important;
+    }
+
+    .site-nav-panel {
+        display: none !important;
+    }
+
+    .site-nav-panel.active {
+        display: block !important;
+    }
+}

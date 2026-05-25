@@ -1,0 +1,371 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    background:#000;
+}
+
+/* ================= NAVBAR ================= */
+
+.site-navbar{
+    width:100%;
+    height:92px;
+    background:#5b0013;
+    border-bottom:3px solid #d4af37;
+    position:sticky;
+    top:0;
+    left:0;
+    z-index:99999;
+}
+
+.site-nav-inner{
+    width:90%;
+    max-width:1400px;
+    height:92px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.site-logo{
+    font-family:'Cinzel',serif;
+    font-size:34px;
+    font-weight:800;
+    color:#fff;
+    text-decoration:none;
+    letter-spacing:1px;
+    white-space:nowrap;
+    animation:logoGlow 2s infinite alternate;
+}
+
+.site-logo span{
+    color:#d4af37;
+}
+
+@keyframes logoGlow{
+    from{
+        text-shadow:0 0 8px rgba(255,215,0,.5);
+    }
+    to{
+        text-shadow:
+        0 0 12px gold,
+        0 0 25px gold,
+        0 0 45px #d4af37;
+    }
+}
+
+.site-nav-panel{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.site-nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    list-style:none;
+}
+
+.site-nav-links a{
+    color:#fff;
+    text-decoration:none;
+    text-transform:uppercase;
+    font-weight:800;
+    font-size:15px;
+}
+
+.site-nav-links a:hover,
+.site-nav-links a.active{
+    color:#d4af37;
+}
+
+.site-actions{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.site-donate{
+    background:#d4af37;
+    color:#2b0000;
+    padding:13px 28px;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:900;
+    text-transform:uppercase;
+}
+
+.site-menu-btn{
+    display:none;
+    width:46px;
+    height:42px;
+    border:2px solid #d4af37;
+    border-radius:10px;
+    background:transparent;
+    cursor:pointer;
+    padding:7px;
+}
+
+.site-menu-btn span{
+    display:block;
+    height:3px;
+    width:100%;
+    background:#fff;
+    border-radius:10px;
+    margin:6px 0;
+}
+
+.site-menu-btn.active span:nth-child(1){
+    transform:translateY(9px) rotate(45deg);
+}
+
+.site-menu-btn.active span:nth-child(2){
+    opacity:0;
+}
+
+.site-menu-btn.active span:nth-child(3){
+    transform:translateY(-9px) rotate(-45deg);
+}
+
+/* Translator */
+
+#google_translate_element{
+    min-width:140px;
+}
+
+.goog-te-gadget{
+    font-size:0 !important;
+}
+
+.goog-te-combo{
+    width:160px;
+    padding:8px 10px;
+    border-radius:8px;
+    border:1px solid #d4af37;
+    background:#fff;
+    color:#3b0000;
+}
+
+/* ================= HERO ================= */
+
+.hero-section{
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.hero-video{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:1;
+}
+
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+    z-index:2;
+}
+
+/* Moving white mantra bar */
+
+.mantra-bar{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    overflow:hidden;
+    background:#fff;
+    border-bottom:2px solid #d4af37;
+    padding:16px 0;
+    white-space:nowrap;
+    z-index:50;
+}
+
+.mantra-bar h2{
+    display:inline-block;
+    margin:0;
+    padding-left:100%;
+    color:#4A0E17;
+    font-size:32px;
+    font-weight:900;
+    animation:moveText 16s linear infinite;
+}
+
+@keyframes moveText{
+    0%{
+        transform:translateX(0);
+    }
+    100%{
+        transform:translateX(-140%);
+    }
+}
+
+/* Hero content */
+
+.hero-content{
+    position:absolute;
+    top:58%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:100%;
+    text-align:center;
+    color:#fff;
+    z-index:60;
+    padding:0 20px;
+}
+
+.om-icon{
+    width:100px;
+    margin-bottom:20px;
+    filter:
+    drop-shadow(0 0 10px gold)
+    drop-shadow(0 0 25px rgba(255,215,0,.8));
+}
+
+.main-title{
+    font-family:'Cinzel',serif;
+    font-size:70px;
+    color:#d4af37;
+    text-shadow:
+    0 0 15px rgba(212,175,55,.7),
+    2px 2px 10px #000;
+}
+
+.subtitle{
+    margin-top:10px;
+    font-size:16px;
+    letter-spacing:4px;
+    text-transform:uppercase;
+}
+
+.hindi-subtitle{
+    margin-top:10px;
+    font-size:28px;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+    .site-nav-inner{
+        width:100%;
+        padding:0 18px;
+    }
+
+    .site-logo{
+        font-size:23px;
+        line-height:1.1;
+    }
+
+    .site-menu-btn{
+        display:block;
+        flex-shrink:0;
+    }
+
+    .site-nav-panel{
+        display:none;
+        position:absolute;
+        top:92px;
+        left:0;
+        width:100%;
+        background:#5b0013;
+        border-top:2px solid #d4af37;
+        padding:22px 18px;
+        text-align:center;
+        box-shadow:0 15px 30px rgba(0,0,0,.35);
+    }
+
+    .site-nav-panel.active{
+        display:block;
+    }
+
+    .site-nav-links{
+        flex-direction:column;
+        gap:0;
+        width:100%;
+    }
+
+    .site-nav-links li{
+        width:100%;
+    }
+
+    .site-nav-links a{
+        display:block;
+        padding:13px 10px;
+        font-size:17px;
+        border-bottom:1px solid rgba(255,255,255,.15);
+    }
+
+    .site-actions{
+        margin-top:18px;
+        flex-direction:column;
+        gap:14px;
+    }
+
+    .goog-te-combo{
+        width:230px;
+        max-width:100%;
+    }
+
+    .site-donate{
+        display:inline-block;
+        padding:13px 35px;
+    }
+
+    .mantra-bar{
+        padding:10px 0;
+    }
+
+    .mantra-bar h2{
+        font-size:16px;
+        animation-duration:13s;
+    }
+
+    .hero-content{
+        top:66%;
+    }
+
+    .om-icon{
+        width:70px;
+    }
+
+    .main-title{
+        font-size:40px;
+        line-height:1.2;
+    }
+
+    .subtitle{
+        font-size:12px;
+        letter-spacing:2px;
+    }
+
+    .hindi-subtitle{
+        font-size:18px;
+    }
+}
+
+@media(max-width:420px){
+
+    .site-logo{
+        font-size:20px;
+    }
+
+    .main-title{
+        font-size:36px;
+    }
+
+    .mantra-bar h2{
+        font-size:14px;
+    }
+}
